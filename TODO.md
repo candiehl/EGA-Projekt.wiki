@@ -1,7 +1,7 @@
-Mike: Wizard
+Mike: Random Graph Generator
 
-Can: Graph Window
+Can: Pass Informations
 
 Description more accurate in Forum
 
-23.12.15 17 Uhr
+29.12.15 17 Uhr
