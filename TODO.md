@@ -6,4 +6,11 @@ Can: Test Environment
 
 Description more accurate in Forum
 
+Currently considered graph visualization tools:
+JUNG2:
+http://jung.sourceforge.net/index.html
+http://www.grotto-networking.com/JUNG/JUNG2-Tutorial.pdf
+Ubigraph:
+http://www.ubietylab.net/ubigraph/content/Docs/index.html
+
 03.01.16 17 Uhr
