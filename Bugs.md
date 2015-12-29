@@ -1,0 +1,1 @@
+* Empty Inputs lead to crash
