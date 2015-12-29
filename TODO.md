@@ -1,7 +1,9 @@
-Mike: Random Graph Generator
+Mike: Visualization
 
-Can: Pass Informations
+Can: Test Environment
+* Protocol File
+* Small and Stress test as CSV
 
 Description more accurate in Forum
 
-29.12.15 17 Uhr
+.01.16 17 Uhr
