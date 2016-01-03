@@ -4,6 +4,8 @@ Mike:
 Can: Test Environment
 * Protocol File
 * Sensible Values for Small and Stress test as CSV 
+* Instances in seperate files
+* Seperate Folders for differents experiments
 
 Description more accurate in Forum
 
