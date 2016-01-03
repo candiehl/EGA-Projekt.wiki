@@ -1,8 +1,9 @@
-Mike: Visualization
+Mike:
+* Visualization
 
 Can: Test Environment
 * Protocol File
-* Small and Stress test as CSV
+* Sensible Values for Small and Stress test as CSV 
 
 Description more accurate in Forum
 
