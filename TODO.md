@@ -2,7 +2,7 @@ Mike:
 * Visualization
 
 Can: Test Environment
-* Protocol File
+* Protocol File (Save edges and timestamp)
 * Sensible Values for Small and Stress test as CSV 
 * Instances in seperate files
 * Seperate Folders for differents experiments
@@ -16,4 +16,4 @@ http://www.grotto-networking.com/JUNG/JUNG2-Tutorial.pdf
 Ubigraph:
 http://www.ubietylab.net/ubigraph/content/Docs/index.html
 
-03.01.16 17 Uhr
+05.01.16 17 Uhr
