@@ -6,6 +6,7 @@ Can: Test Environment
 * Sensible Values for Small and Stress test as CSV 
 * Instances in seperate files
 * Seperate Folders for differents experiments
+* Super class for the algorithms
 
 Description more accurate in Forum
 
