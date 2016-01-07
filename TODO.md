@@ -4,6 +4,8 @@ Mike:
 Can: Test Environment
 * Make Dummy Graph visible
 * Ford-Fulkerson (Depth First Search)
+* First Node start, last is goal
+* Lower starting values (5 Nodes maybe as default value)
 
 Description more accurate in Forum
 
