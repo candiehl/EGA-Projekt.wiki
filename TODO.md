@@ -16,4 +16,4 @@ http://www.grotto-networking.com/JUNG/JUNG2-Tutorial.pdf
 Ubigraph:
 http://www.ubietylab.net/ubigraph/content/Docs/index.html
 
-07.01.16 17 Uhr
+09.01.16 17 Uhr
