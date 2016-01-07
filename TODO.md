@@ -2,11 +2,8 @@ Mike:
 * Visualization (Triangulation, Implemantion in Panel)
 
 Can: Test Environment
-* Protocol File (Save edges and timestamp)
-* Sensible Values for Small and Stress test as CSV 
-* Instances in seperate files
-* Seperate Folders for differents experiments
-* Super class for the algorithms
+* Make Dummy Graph visible
+* Ford-Fulkerson (Depth First Search)
 
 Description more accurate in Forum
 
